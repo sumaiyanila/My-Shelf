@@ -22,18 +22,13 @@
 ## Screenshots
 
 <p align="center">
-  <img src="docs/screenshots/home.png" alt="Books tab with a list of books, hearts and quotes" width="320">
- <img src="docs/screenshots/add-book.png" alt="Add a book window" width="320">
+  <img src="docs/home.png" alt="Books tab with a list of books, hearts and quotes" width="320">
+ <img src="docs/add-book.png" alt="Add a book window" width="320">
 </p>
 <p align="center">
-  <img src="docs/screenshots/group-by-writer.png" alt="Books grouped by writer" width="320">
-  <img src="docs/screenshots/poetry.png" alt="Poetry and quotes tab" width="320">
+ 
+  <img src="docs/poetry.png" alt="Poetry and quotes tab" width="320">
 </p>
-<p align="center">
-  <img src="docs/screenshots/dark-mode.png" alt="Dark mode" width="320">
-  <img src="docs/screenshots/mobile.png" alt="My Shelf on a phone" width="160">
-</p>
-
 
 
 ## Table of contents
