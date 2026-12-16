@@ -4,10 +4,15 @@
 
 # My Shelf
 
-**A personal reading journal in flamingo pink.**
-Track what you have read and want to read, rate books with hearts instead of stars, keep one quote from every book, and collect poetry you love.
+**A personal reading journal to track the books & more**
+
+:pink_heart:Track what you have read and want to read    
+:pink_heart:rate books with hearts  
+:pink_heart: one quote from every book  
+:pink_heart:collect poetry you love.
 
 [Live demo](https://sumsiyanila.github.io/My-Shelf/) · [User guide](docs/USER-GUIDE.md) 
+
 ![HTML5](https://img.shields.io/badge/HTML5-F4698F?style=flat-square) ![CSS3](https://img.shields.io/badge/CSS3-FC8EAC?style=flat-square) ![JavaScript](https://img.shields.io/badge/JavaScript-4A1D33?style=flat-square) ![No dependencies](https://img.shields.io/badge/dependencies-none-F4698F?style=flat-square) ![License MIT](https://img.shields.io/badge/license-MIT-FC8EAC?style=flat-square)
 
 </div>
@@ -79,9 +84,9 @@ My Shelf is plain HTML, CSS and JavaScript. There is nothing to install or build
 ### Option 2: Host it free on GitHub Pages
 1. Push the project to a public GitHub repository.
 2. Go to **Settings > Pages**, choose **Deploy from a branch**, select `main` and `/ (root)`, then **Save**.
-3. Your app will be live at `https://YOUR-USERNAME.github.io/YOUR-REPO/` after a minute.
+3. Your app will be live at `https://sumaiyanila.github.io/My-Shelf/` after a minute.
 
-Full steps are in [docs/DEPLOY.md](docs/DEPLOY.md).
+
 
 ## How to use
 
