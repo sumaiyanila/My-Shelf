@@ -1,0 +1,12 @@
+{
+  "app": "My Shelf",
+  "version": 1,
+  "books": [
+    {"id":"s1","title":"Emma","author":"Jane Austen","status":"read","formats":["Physical"],"love":5,"quote":"There is no charm equal to tenderness of heart.","added":1700000000000},
+    {"id":"s2","title":"Pride and Prejudice","author":"Jane Austen","status":"want","formats":["PDF"],"love":0,"quote":"","added":1700000100000},
+    {"id":"s3","title":"Gitanjali","author":"Rabindranath Tagore","status":"read","formats":["Audiobook","Physical"],"love":4,"quote":"","added":1700000200000}
+  ],
+  "poems": [
+    {"id":"p1","kind":"poem","title":"Stray Birds","text":"Let life be beautiful like summer flowers\nand death like autumn leaves.","writer":"Rabindranath Tagore","added":1700000300000}
+  ]
+}
