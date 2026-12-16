@@ -7,8 +7,7 @@
 **A personal reading journal in flamingo pink.**
 Track what you have read and want to read, rate books with hearts instead of stars, keep one quote from every book, and collect poetry you love.
 
-[Live demo](https://YOUR-USERNAME.github.io/YOUR-REPO/) · [User guide](docs/USER-GUIDE.md) · [Deploy guide](docs/DEPLOY.md)
-
+[Live demo](https://sumsiyanila.github.io/My-Shelf/) · [User guide](docs/USER-GUIDE.md) 
 ![HTML5](https://img.shields.io/badge/HTML5-F4698F?style=flat-square) ![CSS3](https://img.shields.io/badge/CSS3-FC8EAC?style=flat-square) ![JavaScript](https://img.shields.io/badge/JavaScript-4A1D33?style=flat-square) ![No dependencies](https://img.shields.io/badge/dependencies-none-F4698F?style=flat-square) ![License MIT](https://img.shields.io/badge/license-MIT-FC8EAC?style=flat-square)
 
 </div>
@@ -17,7 +16,7 @@ Track what you have read and want to read, rate books with hearts instead of sta
 
 ## Screenshots
 
-[`<p align="center">
+<p align="center">
   <img src="docs/screenshots/home.png" alt="Books tab with a list of books, hearts and quotes" width="320">
  <img src="docs/screenshots/add-book.png" alt="Add a book window" width="320">
 </p>
@@ -27,7 +26,7 @@ Track what you have read and want to read, rate books with hearts instead of sta
 </p>
 <p align="center">
   <img src="docs/screenshots/dark-mode.png" alt="Dark mode" width="320">
-  <img src="docs/screenshots/mobile.png" alt="My Shelf on a phone" width="160">`]
+  <img src="docs/screenshots/mobile.png" alt="My Shelf on a phone" width="160">
 </p>
 
 
