@@ -34,7 +34,6 @@
 ## Table of contents
 
 - [Features](#features)
-- [Getting started](#getting-started)
 - [How to use](#how-to-use)
 - [Your data and privacy](#your-data-and-privacy)
 - [Backup file format](#backup-file-format)
@@ -67,20 +66,6 @@
 - **Back up and restore** your data as a file.
 - Works on phones, tablets and computers.
 - No account, no server, no tracking, no cost.
-
-## Getting started
-
-My Shelf is plain HTML, CSS and JavaScript. There is nothing to install or build.
-
-### Option 1: Use it on your computer
-1. Download or clone this repository.
-2. Open `index.html` in your browser.
-
-### Option 2: Host it free on GitHub Pages
-1. Push the project to a public GitHub repository.
-2. Go to **Settings > Pages**, choose **Deploy from a branch**, select `main` and `/ (root)`, then **Save**.
-3. Your app will be live at `https://sumaiyanila.github.io/My-Shelf/` after a minute.
-
 
 
 ## How to use
