@@ -13,7 +13,7 @@
 
 [Live demo](https://sumaiyanila.github.io/My-Shelf/) · [User guide](docs/USER-GUIDE.md) 
 
-![HTML5](https://img.shields.io/badge/HTML5-F4698F?style=flat-square) ![CSS3](https://img.shields.io/badge/CSS3-FC8EAC?style=flat-square) ![JavaScript](https://img.shields.io/badge/JavaScript-4A1D33?style=flat-square) ![No dependencies](https://img.shields.io/badge/dependencies-none-F4698F?style=flat-square) ![License MIT](https://img.shields.io/badge/license-MIT-FC8EAC?style=flat-square)
+![HTML](https://img.shields.io/badge/HTML5-F4698F?style=flat-square) ![CSS](https://img.shields.io/badge/CSS3-FC8EAC?style=flat-square) ![JavaScript](https://img.shields.io/badge/JavaScript-4A1D33?style=flat-square) ![No dependencies](https://img.shields.io/badge/dependencies-none-F4698F?style=flat-square) ![License MIT](https://img.shields.io/badge/license-MIT-FC8EAC?style=flat-square)
 
 </div>
 
